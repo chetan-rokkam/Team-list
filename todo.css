@@ -1,0 +1,49 @@
+.column {
+    display: flex;      
+    height: 80vh;
+    gap: 0px;           
+    flex-direction: row;
+    padding: 10px;
+    align-items: flex-start;
+
+    
+}
+
+
+.container {
+    width: 50%;
+    margin: auto;
+    height: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: lightgreen;
+
+}
+.header {
+
+    background-color: green;
+    padding: 20px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#mylist {
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+    margin-left: 500px;
+    display: flex;
+}
+
